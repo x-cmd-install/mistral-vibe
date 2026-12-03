@@ -39,12 +39,12 @@ Total: **1,128,551** lines of code across **6481** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 8 | 0 | 109 | 196 | 0 |
-| last60d | 2026-10-02 | 0 | 18 | 0 | 191 | 260 | 0 |
-| 90d | 2026-09-02 | 0 | 28 | 0 | 217 | 293 | 0 |
-| last180d | 2026-06-04 | 0 | 55 | 0 | 276 | 337 | 0 |
-| 360d | 2025-12-06 | 0 | 112 | 0 | 572 | 389 | 0 |
-| last720d | 2024-12-11 | 0 | 112 | 0 | 572 | 389 | 0 |
+| 30d | 2026-11-03 | 0 | 7 | 0 | 110 | 212 | 0 |
+| last60d | 2026-10-04 | 0 | 18 | 0 | 197 | 281 | 0 |
+| 90d | 2026-09-04 | 0 | 27 | 0 | 226 | 314 | 0 |
+| last180d | 2026-06-06 | 0 | 55 | 0 | 283 | 360 | 0 |
+| 360d | 2025-12-08 | 0 | 112 | 0 | 582 | 411 | 0 |
+| last720d | 2024-12-13 | 0 | 112 | 0 | 582 | 411 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for mistral-vibe lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:43:14Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:13:22Z._
