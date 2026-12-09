@@ -2,8 +2,8 @@
   srcname: mistral-vibe
   binname: mistral-vibe
   visiblename: mistral-vibe
-  version: 3.1.4
-  origversion: 3.1.4-1
+  version: 3.2.1
+  origversion: 3.2.1-1
   status: newest
   summary: Minimal CLI coding agent by Mistral
   maintainers:
@@ -14,8 +14,8 @@
   srcname: mistral-vibe-bin
   binname: mistral-vibe-bin
   visiblename: mistral-vibe-bin
-  version: 3.1.4
-  origversion: 3.1.4-1
+  version: 3.2.1
+  origversion: 3.2.1-1
   status: newest
   summary: Minimal CLI coding agent by Mistral (binary release)
   maintainers:
@@ -49,10 +49,23 @@
     - manaikilaut@gmail.com
   licenses:
     - Apache-2.0
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: mistral-vibe
   visiblename: mistral-vibe
   version: 3.1.0
+  origversion: null
+  status: outdated
+  summary: Minimal CLI coding agent by Mistral
+  maintainers:
+    - gaetan@glepage.com
+    - william.phetsinorath@shikanime.studio
+    - manaikilaut@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_unstable
+  srcname: mistral-vibe
+  visiblename: mistral-vibe
+  version: 3.1.5
   origversion: null
   status: outdated
   summary: Minimal CLI coding agent by Mistral
