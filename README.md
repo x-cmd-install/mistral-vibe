@@ -12,15 +12,15 @@ x install mistral-vibe
 
 ## Code insight
 
-Total: **1,433,651** lines of code across **7522** files in the top 5 languages.
+Total: **1,493,742** lines of code across **7700** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 812,511 | 30,073 | 128,798 | 3350 |
-| Rust | 297,862 | 6,139 | 29,122 | 1750 |
-| Svg | 207,442 | 0 | 7,836 | 973 |
+| Python | 857,615 | 31,602 | 135,299 | 3443 |
+| Rust | 307,963 | 6,448 | 29,970 | 1789 |
+| Svg | 211,820 | 0 | 7,996 | 993 |
 | CHeader | 72,947 | 11,777 | 12,225 | 1 |
-| Json | 39,520 | 0 | 0 | 1448 |
+| Json | 40,009 | 0 | 0 | 1474 |
 
 ## Source
 
@@ -39,12 +39,12 @@ Total: **1,433,651** lines of code across **7522** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 8 | 0 | 96 | 255 | 0 |
-| last60d | 2026-10-15 | 0 | 18 | 0 | 221 | 332 | 0 |
-| 90d | 2026-09-15 | 0 | 24 | 0 | 300 | 363 | 0 |
-| last180d | 2026-06-17 | 0 | 54 | 0 | 395 | 364 | 0 |
-| 360d | 2025-12-19 | 0 | 103 | 0 | 633 | 366 | 0 |
-| last720d | 2024-12-24 | 0 | 115 | 0 | 760 | 367 | 0 |
+| 30d | 2026-11-15 | 0 | 9 | 0 | 92 | 260 | 0 |
+| last60d | 2026-10-16 | 0 | 19 | 0 | 223 | 340 | 0 |
+| 90d | 2026-09-16 | 0 | 25 | 0 | 302 | 370 | 0 |
+| last180d | 2026-06-18 | 0 | 55 | 0 | 398 | 371 | 0 |
+| 360d | 2025-12-20 | 0 | 104 | 0 | 633 | 373 | 0 |
+| last720d | 2024-12-25 | 0 | 116 | 0 | 765 | 373 | 0 |
 
 ## Improve this data
 
@@ -55,4 +55,4 @@ Install metadata for mistral-vibe lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:37:13Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:03:43Z._
