@@ -39,12 +39,22 @@ Total: **1,700,946** lines of code across **8526** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 10 | 0 | 89 | 279 | 0 |
-| last60d | 2026-11-01 | 0 | 18 | 0 | 231 | 450 | 0 |
-| 90d | 2026-10-02 | 0 | 28 | 0 | 326 | 501 | 0 |
-| last180d | 2026-07-04 | 0 | 53 | 0 | 446 | 505 | 0 |
-| 360d | 2026-01-05 | 0 | 105 | 0 | 678 | 507 | 0 |
-| last720d | 2025-01-10 | 0 | 122 | 0 | 830 | 507 | 0 |
+| 30d | 2026-12-02 | 0 | 10 | 0 | 85 | 276 | 0 |
+| last60d | 2026-11-02 | 0 | 18 | 0 | 232 | 458 | 0 |
+| 90d | 2026-10-03 | 0 | 28 | 0 | 329 | 513 | 0 |
+| last180d | 2026-07-05 | 0 | 53 | 0 | 449 | 517 | 0 |
+| 360d | 2026-01-06 | 0 | 105 | 0 | 678 | 519 | 0 |
+| last720d | 2025-01-11 | 0 | 122 | 0 | 834 | 519 | 0 |
+
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/mistral-vibe). **3** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.2.10` | ✅ latest |
+| Nix unstable | `3.2.9` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.25.8` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -55,4 +65,4 @@ Install metadata for mistral-vibe lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:10:36Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:33:21Z._
