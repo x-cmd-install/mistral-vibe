@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:32:55Z
+  collectedAt: 2027-01-02T07:03:08Z
 timeline:
   created: 
   lastCommit: 
@@ -24,52 +24,52 @@ popularity:
   issue: 0
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 10
+    mergedPR: 9
     openPR: 0
-    closedIssue: 85
-    openIssue: 276
+    closedIssue: 84
+    openIssue: 275
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 18
+    mergedPR: 17
     openPR: 0
-    closedIssue: 232
-    openIssue: 458
+    closedIssue: 228
+    openIssue: 463
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 28
     openPR: 0
-    closedIssue: 329
-    openIssue: 513
+    closedIssue: 325
+    openIssue: 522
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 53
     openPR: 0
     closedIssue: 449
-    openIssue: 517
+    openIssue: 526
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
-    mergedPR: 105
+    mergedPR: 104
     openPR: 0
-    closedIssue: 678
-    openIssue: 519
+    closedIssue: 675
+    openIssue: 528
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 122
     openPR: 0
     closedIssue: 834
-    openIssue: 519
+    openIssue: 528
     commit: 0
 total:
   release: 0
@@ -83,7 +83,7 @@ graphqlErrors:
   - Although you appear to have the correct authorization credentials, the `mistralai` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.
 ---
 path: /home/runner/.x-repo/github.com/mistralai/mistral-vibe
-collectedAt: 2027-01-01T07:33:06Z
+collectedAt: 2027-01-02T07:03:22Z
 loc:
   Python:
     code: 993970
